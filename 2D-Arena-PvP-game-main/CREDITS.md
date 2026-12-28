@@ -1,14 +1,15 @@
 # Credits
 
-The images, font and gun sound in `assets/` come from Danial's pygame
-tutorial, used under the MIT License.
+Heaven Game: Chippa Sahab is created by:
 
-- Repo: https://github.com/danqzq/pygame-introductory-tutorial-game
-- YouTube: https://www.youtube.com/@danqzq
+- Muhammad Obaidullah
+- Saim Rauf
+- Shahtraiz
+- Hussain Abid
 
 ## MIT License
 
-Copyright (c) 2022 Danial
+Copyright (c) 2026 Muhammad Obaidullah, Saim Rauf, Shahtraiz and Hussain Abid
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
